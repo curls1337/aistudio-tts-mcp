@@ -1,0 +1,44 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Backup & temp files
+*.bak
+*.bak_*
+*.overwritten_*
+*.orig
+*.log
+*.tmp
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Personal Google Chrome sessions, cookies, credentials & generated audio
+profiles/
+profiles.json
+accounts.txt
+aistudio_tts_project/profiles/
+aistudio_tts_project/profiles.json
+aistudio_tts_project/accounts.txt
+aistudio_tts_project/outputs/
+aistudio_tts_project/venv/
+outputs/
+tts_outputs/
+narrator_voice_config.json
+sfx_library/
+*.wav
+*.mp3
+*.mp4
+
+# Never commit skills or memory
+skill/
+skills/
+memory/
+memories/
+state.db*

@@ -1,0 +1,7 @@
+# Format file accounts.txt untuk Auto-Login:
+# email|password|2fa_secret
+# atau
+# email----password----2fa_secret
+
+contoh_akun1@gmail.com|PasswordRahasia123|JBSWY3DPEHPK3PXP
+contoh_akun2@gmail.com|PasswordRahasia456|sigu ncmq vcu2 kkji laxl j5pw cvq4 ugaj

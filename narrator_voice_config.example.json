@@ -1,0 +1,56 @@
+{
+  "aistudio_narrator_voice": "Fola",
+  "nineroute_narrator_voice": "Achird",
+  "narrator_shortlist": [
+    {
+      "provider": "9route",
+      "voice": "Achird",
+      "gender": "Male",
+      "label": "Friendly"
+    },
+    {
+      "provider": "aistudio",
+      "voice": "Fola",
+      "gender": "Female",
+      "label": "Storyteller"
+    },
+    {
+      "provider": "aistudio",
+      "voice": "Brio",
+      "gender": "Male",
+      "label": "Podcast"
+    },
+    {
+      "provider": "aistudio",
+      "voice": "Sola",
+      "gender": "Female",
+      "label": "Tutor"
+    },
+    {
+      "provider": "9route",
+      "voice": "Algieba",
+      "gender": "Male",
+      "label": "Smooth"
+    },
+    {
+      "provider": "9route",
+      "voice": "Achernar",
+      "gender": "Female",
+      "label": "Soft"
+    },
+    {
+      "provider": "9route",
+      "voice": "Kore",
+      "gender": "Female",
+      "label": "Firm"
+    },
+    {
+      "provider": "9route",
+      "voice": "Leda",
+      "gender": "Female",
+      "label": "Youthful"
+    }
+  ],
+  "narrator_style": "Storytelling narrator in natural Indonesian, clear articulation, steady expressive pacing",
+  "updated_at": "2026-11-27T13:48:51.658Z"
+}

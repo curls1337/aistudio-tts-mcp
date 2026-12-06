@@ -1,0 +1,13 @@
+[Unit]
+Description=AI Studio & 9route Gemini TTS MCP Streamable-HTTP Bridge (Docker Gateway 172.17.0.1:8789 for Agent Zero)
+After=network.target 9route.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/USER/apps/aistudio-tts-mcp
+ExecStart=/home/USER/apps/aistudio-tts-mcp/.venv/bin/python /home/USER/apps/aistudio-tts-mcp/server.py --transport streamable-http --host 172.17.0.1 --port 8789 --path-map /a0/usr=/home/USER/apps/agent-zero/usr --default-out-dir /home/USER/apps/agent-zero/usr/tts_outputs
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target
